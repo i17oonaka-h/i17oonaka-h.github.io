@@ -26,10 +26,10 @@ nav_order: 6
   </div>
 
   <div class="education-item current">
-    <div class="year-range">2026.04-now</div>
+    <div class="year-range">2026.04 — now</div>
     <div class="institution">
       <h3>LY Corporation</h3>
-      <div class="degree">Full-time Engineer</div>
+      <div class="degree">Machine Learning Engineer in E-commerce</div>
     </div>
   </div>
 

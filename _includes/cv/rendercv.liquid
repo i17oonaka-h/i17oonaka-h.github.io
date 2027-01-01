@@ -124,7 +124,7 @@
                     {% elsif section_title == 'Experience' %}
                       <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.position }}</h6>
                       <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.company }}</h6>
-                    {% elsif section_title contains 'Publication' %}
+                    {% elsif section_title contains 'Publication' or section_title contains 'Preprint' %}
                       <h6 class="title font-weight-bold ml-1 ml-md-4">
                         {% if entry.url -%}
                           <a href="{{ entry.url }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>

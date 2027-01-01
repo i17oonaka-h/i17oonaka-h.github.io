@@ -1,6 +1,6 @@
 cv:
   name: Hien Ohnaka
-  headline: Doctoral Student & Engineer
+  headline: Doctoral Student & Machine Learning Engineer
   email: ohnaka.hien@gmail.com
   location: Japan
 
@@ -12,14 +12,16 @@ cv:
 
   sections:
     Profile:
-      - Doctoral student at The University of Osaka and full-time engineer at LY Corporation, Japan.
+      - Doctoral student at The University of Osaka and Machine Learning Engineer working in e-commerce at LY Corporation, Japan.
 
     Experience:
       - company: LY Corporation
-        position: Full-time Engineer
+        position: Machine Learning Engineer
         location: Japan
         start_date: 2026-04
         end_date: present
+        highlights:
+          - Working on machine learning and data science engineering for e-commerce services.
 
       - company: LY Corporation R&D
         position: Part-time Researcher
@@ -147,6 +149,24 @@ cv:
         date: 2023-06
         url: https://doi.org/10.1109/ICASSP49357.2023.10096517
 
+    Preprints:
+      - title: Guided Speaker Embedding Based Multiparty VAP
+        authors:
+          - Hien Ohnaka
+          - Koichiro Yoshino
+        journal: arXiv preprint arXiv:2612.03513
+        date: 2026-12
+        url: https://arxiv.org/abs/2612.03513
+
+      - title: Real-Time Short-Response Selection for Spoken Dialogue Systems
+        authors:
+          - Hien Ohnaka
+          - Kazuyo Onishi
+          - Koichiro Yoshino
+        journal: arXiv preprint arXiv:2611.09057
+        date: 2026-11
+        url: https://arxiv.org/abs/2611.09057
+
     Awards:
       - name: Best Student Award
         date: 2026-03
@@ -168,6 +188,7 @@ cv:
           - 吉野 幸一郎
         journal: 言語処理学会第32回年次大会
         date: 2026-03
+        url: https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P5-11.pdf
 
       - title: Voice Activity Projection とガンマ分布ハザード関数を用いて対話の間を考慮したターンシフトモデル
         authors:
@@ -176,6 +197,7 @@ cv:
           - 吉野 幸一郎
         journal: 言語処理学会第32回年次大会
         date: 2026-03
+        url: https://www.anlp.jp/proceedings/annual_meeting/2026/pdf_dir/P5-8.pdf
 
       - title: リアルタイム音声対話システムのための応答タイミングと短文応答の同時予測
         authors:
@@ -223,6 +245,7 @@ cv:
           - 宮崎 亮一
         journal: 日本音響学会講演論文集
         date: 2024-03
+        url: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402223769076990
 
       - title: クリーン不要なDNN音声雑音除去に用いる目的信号の分析
         authors:
@@ -231,6 +254,7 @@ cv:
           - 宮崎 亮一
         journal: 日本音響学会講演論文集
         date: 2024-03
+        url: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402212955138260
 
       - title: 過学習の抑制に基づく事前学習不要なDNN音声強調
         authors:
@@ -240,6 +264,7 @@ cv:
           - 宮崎 亮一
         journal: 第26回関西支部若手研究者交流研究発表会
         date: 2023-12
+        url: https://asj-kansai.acoustics.jp/event/26wakate/
 
       - title: Double-DIPに基づく教師なし雑音除去の分析と性能改善
         authors:
@@ -247,6 +272,7 @@ cv:
           - 宮崎 亮一
         journal: 日本音響学会講演論文集
         date: 2023-03
+        url: https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202302259526251777
 
       - title: Visual onoma-to-wave：音源画像と画像オノマトペを利用した環境音合成の提案
         authors:
@@ -258,6 +284,7 @@ cv:
           - 猿渡 洋
         journal: 電子情報通信学会 音声研究会
         date: 2023-02
+        url: https://ken.ieice.org/ken/paper/20230221XoF5/
 
       - title: クリーン音声を必要としない時間領域でのDNN音声強調
         authors:
@@ -266,6 +293,7 @@ cv:
           - 宮崎 亮一
         journal: 第25回関西支部若手研究者交流研究発表会
         date: 2022-11
+        url: https://asj-kansai.acoustics.jp/event/25wakate/
 
       - title: Double-DIP に基づく単一雑音混入音声のみを用いた雑音除去の検討
         authors:
@@ -274,6 +302,7 @@ cv:
           - 宮崎 亮一
         journal: 電子情報通信学会 応用音響研究会
         date: 2022-05
+        url: https://ken.ieice.org/ken/paper/20220513e8ed/
 
       - title: 深層ニューラルネットワークにおける学習過程の信号分布に着目した雑音抑圧の検討
         authors:
@@ -282,6 +311,7 @@ cv:
           - 宮崎 亮一
         journal: 第24回関西支部若手研究者交流研究発表会
         date: 2021-12
+        url: https://asj-kansai.acoustics.jp/event/24wakate/
 
 design:
   theme: classic

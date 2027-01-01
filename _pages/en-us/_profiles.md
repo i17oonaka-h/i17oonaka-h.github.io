@@ -31,6 +31,6 @@ latest_posts:
 
 I'm a doctoral student in the Graduate School of Engineering Science at The University of Osaka, Japan.
 I belong to the <a href='https://www.dis.sys.es.osaka-u.ac.jp/'>Dialogue Intelligence Systems Laboratory (Yoshino Laboratory)</a>, supervised by <a href='https://pomdp.net/'>Prof. Koichiro Yoshino</a>.
-I'm also a full-time engineer at <a href='https://www.lycorp.co.jp/en/'>LY Corporation</a>.
+I'm also a Machine Learning Engineer working in e-commerce at <a href='https://www.lycorp.co.jp/en/'>LY Corporation</a>.
 
 My research interests are spoken language processing and audio signal processing.
